@@ -1,0 +1,248 @@
+/*
+   LAYOUT: Navigation (Header)
+*/
+
+.glass-nav {
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: var(--max-width); /* Matches the container to stay aligned */
+    padding: 1.5rem 2rem; /* Matches container padding */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    
+    /* Apple-style glassmorphism */
+    background-color: rgba(11, 15, 25, 0.7); /* Semi-transparent background */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid transparent; /* Can transition to var(--border-color) on scroll */
+}
+
+/* Brand Logo */
+.logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+    z-index: 2;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    gap: 2.5rem;
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.nav-links a {
+    position: relative;
+    padding-bottom: 0.25rem;
+}
+
+/* Subtle hover underline effect for links */
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 1px;
+    background-color: var(--text-main);
+    transition: width var(--transition-fast);
+}
+
+.nav-links a:hover {
+    color: var(--text-main);
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+
+/* =========================================
+   LAYOUT: Hero Section
+   ========================================= */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4rem;
+    
+    /* Premium layout setup */
+    min-height: 90vh;
+    padding-top: 100px; /* Offsets the fixed navigation */
+    padding-bottom: 2rem;
+}
+
+/* Left Column: Identity Content */
+.hero-content {
+    flex: 1;
+    max-width: 650px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: 4.5rem;
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -2px;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+}
+
+.hero h1 .lastname {
+    color: var(--accent);
+    display: block;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    color: var(--text-muted);
+    margin-bottom: 0.5rem;
+}
+
+.hero-tech-focus {
+    font-size: 1.1rem;
+    color: var(--text-dark);
+    margin-bottom: 2.5rem;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+
+/* Right Column: Dashboard Card Wrapper */
+.hero .dashboard-card {
+    flex: 0 0 450px; 
+    width: 450px;
+}
+
+/*
+   LAYOUT: Dashboard Sections (Projects, About, etc.)
+*/
+
+.dashboard-section {
+    padding-top: 120px; /* Gives enough room for the sticky nav when scrolling */
+    padding-bottom: 4rem;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+}
+
+/* Draws a subtle line next to the section title to look like a terminal break */
+.section-line {
+    flex: 1;
+    height: 1px;
+    background-color: var(--border-color);
+}
+
+/*
+   LAYOUT: Projects Grid
+*/
+
+.projects-grid {
+    display: grid;
+    /*Automatically puts cards side-by-side on wide screens, 
+       and stacks them on narrow screens without media queries */
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 2rem;
+}
+/*
+   LAYOUT: About Section Grid
+*/
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.about-text {
+    color: var(--text-muted);
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+    font-size: 1.05rem;
+}
+
+.about-text:last-child {
+    margin-bottom: 0;
+}
+.contact-grid {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 3rem;
+}
+
+.contact-card {
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+}
+
+.contact-actions {
+    justify-content: center;
+    margin-top: 2rem;
+    flex-wrap: wrap; /* Allows buttons to wrap on tight screens */
+}
+
+/*
+   LAYOUT: Footer
+*/
+
+.terminal-footer {
+    border-top: 1px solid var(--border-color);
+    padding-top: 2rem;
+    margin-top: 2rem;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--font-mono);
+}
+
+.footer-logo {
+    font-size: 1.25rem;
+    font-weight: 800;
+    font-family: var(--font-sans);
+}
+
+.footer-logo span {
+    color: var(--accent);
+}
+
+.footer-text {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    text-align: right;
+    line-height: 1.5;
+}
+

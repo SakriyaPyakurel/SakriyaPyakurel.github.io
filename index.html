@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sakriya Pyakurel | AI Developer</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Modular CSS -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- Main Container for scalability -->
+    <div class="container">
+        
+        <!-- NAVIGATION -->
+        <nav class="glass-nav">
+            <div class="logo">SP<span>.</span></div>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#research">Research</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <!-- Changed to semantic anchor tag -->
+            <a href="assets/documents/sakriya_pyakurel_cv.pdf" class="btn-outline" target="_blank">Resume</a>
+        </nav>
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <!-- Left Side: Identity -->
+            <div class="hero-content">
+                <span class="role-tag">AI Developer</span>
+                <h1>SAKRIYA<span class="lastname">PYAKUREL</span></h1>
+                <p class="hero-subtitle">Building deterministic cognitive systems.</p>
+                <p class="hero-tech-focus">Memory &middot; Reasoning &middot; Retrieval</p>
+                
+                <div class="hero-actions">
+                    <!-- Changed to semantic anchor tags -->
+                    <a href="assets/documents/sakriya_pyakurel_cv.pdf" class="btn-primary" target="_blank">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                        Resume
+                    </a>
+                    <a href="https://github.com/SakriyaPyakurel" class="btn-secondary" target="_blank" rel="noopener noreferrer">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        GitHub
+                    </a>
+                    <a href="https://www.linkedin.com/in/sakriya-pyakurel-831551377/" class="btn-secondary" target="_blank" rel="noopener noreferrer">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        LinkedIn
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Side: Live Dashboard Card (Component Naming + System Stats) -->
+            <div class="dashboard-card" id="neural-divergent-card">
+                <div class="dashboard-header">
+                    <span>Current Project</span>
+                    <span class="dashboard-status-live">
+                        <!--<span class="pulse-dot"></span> ONLINE-->
+                        <span style="color: var(--text-muted); font-family: var(--font-mono); font-size: 0.8rem;">Working On</span>  
+                    </span>
+                </div>
+                
+                <h2 class="dashboard-title">Neural Divergent</h2>
+                <div class="dashboard-version">v0.4.0 &mdash; Cognitive Memory System</div>
+                
+                <!-- New System Stats Grid -->
+                <div class="dashboard-stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-label">Memory Nodes</span>
+                        <span class="stat-value" data-counter="2413">2,413</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Knowledge Edges</span>
+                        <span class="stat-value" data-counter="5781">5,781</span>
+                    </div>
+                </div>
+                
+                <div class="dashboard-progress-section">
+                    <div class="dashboard-progress-label">
+                        <span>Overall Progress</span>
+                        <span class="progress-percentage">70%</span>
+                    </div>
+                    <div class="dashboard-progress-bg">
+                        <!-- Using data attribute for JS animation -->
+                        <div class="dashboard-progress-fill" data-progress="70"></div>
+                    </div>
+                </div>
+
+                <div class="dashboard-commit-section">
+                    <span class="dashboard-section-label">Latest Commit</span>
+                    <div class="dashboard-commit-item">
+                        <span class="commit-hash">feat(engine):</span> Neural Divergent-4 
+                        <span class="commit-date">July 2026</span>
+                    </div>
+                </div>
+
+                <div class="dashboard-phase-section">
+                    <span class="dashboard-section-label">Active Phase</span>
+                    <div class="dashboard-phase-text">Phase 5 &middot; Embedding Retrieval</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="dashboard-section">
+        <div class="section-header">
+            <h2 class="section-title">System Architecture & Projects</h2>
+            <div class="section-line"></div>
+        </div>
+
+      <div class="projects-grid">
+    
+    <!-- 1. NEURAL DIVERGENT -->
+    <div class="dashboard-card" id="project-neural-divergent">
+        <div class="dashboard-header">
+            <span>Flagship System</span>
+            <!--<span class="dashboard-status-live"><span class="pulse-dot"></span> Operational</span>-->
+            <span style="color: var(--text-muted); font-family: var(--font-mono); font-size: 0.8rem;">Current</span>
+        </div>
+        
+        <h2 class="dashboard-title">Neural Divergent</h2>
+        <div class="dashboard-version">v0.4.0 &mdash; Cognitive Memory Engine</div>
+        
+        <div class="dashboard-stats-grid">
+            <div class="stat-item">
+                <span class="stat-label">Core Tech</span>
+                <span class="stat-value-sub">Python &middot; FastAPI &middot; spaCy</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Data Store</span>
+                <span class="stat-value-sub">SQLite &middot; Vector Embeddings</span>
+            </div>
+        </div>
+
+        <div class="dashboard-phase-section">
+            <span class="dashboard-section-label">System Architecture</span>
+            <div class="dashboard-commit-item" style="display: block; line-height: 1.8;">
+                User Input &rarr; Extractor &rarr; Semantic Representation &rarr; <br>
+                Importance Estimator &rarr; Memory Decision Engine &rarr; LLM
+            </div>
+        </div>
+
+        <div class="hero-actions" style="margin-top: 1.5rem;">
+            <a href="neural-divergent.html" class="btn-primary" target="_blank">Architecture</a>
+            <a href="https://github.com/SakriyaPyakurel/Neural-Divergent" class="btn-secondary" target="_blank">GitHub</a>
+        </div>
+    </div>
+
+    <!-- 2. ALL IN ONE STORE -->
+    <div class="dashboard-card" id="project-ecommerce">
+        <div class="dashboard-header">
+            <span>E-Commerce Platform</span>
+            <span style="color: var(--text-muted); font-family: var(--font-mono); font-size: 0.8rem;">Status: Functional</span>
+        </div>
+        
+        <h2 class="dashboard-title">All In One Store</h2>
+        <div class="dashboard-version">v1.0.0 &mdash; UI Polish & Deployment Pending</div>
+        
+        <div class="dashboard-stats-grid">
+            <div class="stat-item">
+                <span class="stat-label">Core Backend</span>
+                <span class="stat-value-sub">FastAPI &middot; JWT Auth &middot; REST</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Data Architecture</span>
+                <span class="stat-value-sub">MySQL &middot; SQLAlchemy ORM</span>
+            </div>
+        </div>
+
+        <div class="dashboard-phase-section">
+            <span class="dashboard-section-label">System Architecture</span>
+            <div class="dashboard-commit-item" style="display: block; line-height: 1.8;">
+                Client &rarr; FastAPI REST &rarr; Repository Pattern &rarr; <br>
+                SQLAlchemy ORM &rarr; MySQL Database
+            </div>
+        </div>
+
+        <div class="hero-actions" style="margin-top: 1.5rem;">
+            <!-- Will link to the dedicated case study page -->
+            <a href="ecommerce-architecture.html" class="btn-primary" target="_blank">View Architecture</a>
+            <a href="https://github.com/SakriyaPyakurel/ecommerce-platform" class="btn-secondary" target="_blank">GitHub</a>
+        </div>
+    </div>
+
+    <!-- 3. GOOGLE FLIGHTS ANALYZER -->
+    <div class="dashboard-card" id="project-flights-analyzer">
+        <div class="dashboard-header">
+            <span>Data Extraction System</span>
+            <span style="color: var(--text-muted); font-family: var(--font-mono); font-size: 0.8rem;">Operational</span>
+        </div>
+        
+        <h2 class="dashboard-title">google_flights_analyzer</h2>
+        <div class="dashboard-version">v1.2.0 &mdash; Headless Scraping API</div>
+        
+        <div class="dashboard-stats-grid">
+            <div class="stat-item">
+                <span class="stat-label">Automation Stack</span>
+                <span class="stat-value-sub">Playwright &middot; FastAPI</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Data Dictionary</span>
+                <span class="stat-value-sub">5,000+ Active IATA Codes</span>
+            </div>
+        </div>
+
+        <div class="dashboard-phase-section">
+            <span class="dashboard-section-label">Execution Pipeline</span>
+            <div class="dashboard-commit-item" style="display: block; line-height: 1.8;">
+                FastAPI Endpoint &rarr; Playwright Headless Browser &rarr; <br>
+                Google Flights DOM &rarr; JSON / Dict Structuring
+            </div>
+        </div>
+
+        <div class="hero-actions" style="margin-top: 1.5rem;">
+            <a href="#" class="btn-primary" target="_blank">View Endpoint</a>
+            <a href="https://github.com/SakriyaPyakurel/google_flights_analyzer" class="btn-secondary" target="_blank">GitHub</a>
+        </div>
+    </div>
+
+    <!-- 4. MINI SENTIMENT ANALYZER -->
+    <div class="dashboard-card" id="project-sentiment-analyzer">
+        <div class="dashboard-header">
+            <span>NLP Microservice</span>
+            <span style="color: var(--text-muted); font-family: var(--font-mono); font-size: 0.8rem;">Operational</span>
+        </div>
+        
+        <h2 class="dashboard-title">Mini_Sentiment_Analyzer</h2>
+        <div class="dashboard-version">v1.0.0 &mdash; Embedding Classification</div>
+        
+        <div class="dashboard-stats-grid">
+            <div class="stat-item">
+                <span class="stat-label">Vector Layer</span>
+                <span class="stat-value-sub">sentence_embedder &middot; FastAPI</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Output Tensor</span>
+                <span class="stat-value" style="font-size: 1.1rem; font-weight: 700; color: var(--accent);">Binary [0, 1]</span>
+            </div>
+        </div>
+
+        <div class="dashboard-phase-section">
+            <span class="dashboard-section-label">Processing Pipeline</span>
+            <div class="dashboard-commit-item" style="display: block; line-height: 1.8;">
+                Raw Text Input &rarr; FastAPI Route &rarr; Vector Embedding &rarr; <br>
+                Sentiment Classification Logic &rarr; Boolean Output
+            </div>
+        </div>
+
+        <div class="hero-actions" style="margin-top: 1.5rem;">
+            <a href="https://github.com/SakriyaPyakurel/Mini-Sentiment-Analyzer" class="btn-secondary" target="_blank">GitHub</a>
+        </div>
+    </div>
+
+</div>
+</section>
+<!--
+ ABOUT SECTION
+-->
+    <section id="about" class="dashboard-section">
+        <div class="section-header">
+            <h2 class="section-title">Overview</h2>
+            <div class="section-line"></div>
+        </div>
+
+        <div class="about-grid">
+            
+            <!-- Left Column: Bio with avatar -->
+            <div class="dashboard-card about-bio">
+    <div class="dashboard-header">
+        <span>Profile Status</span>
+        <span style="color: var(--accent); font-family: var(--font-mono); font-size: 0.8rem;">Verified</span>
+    </div>
+    
+    <!-- New Header Block combining Avatar and Title -->
+    <div class="profile-header-block">
+        <img src="assets/images/profile-pic.jpeg" alt="Sakriya Pyakurel" class="operator-avatar">
+        <div>
+            <h3 class="dashboard-title">Sakriya Pyakurel</h3>
+            <div class="dashboard-version" style="margin-top: 0.25rem;">System Architect & AI Developer</div>
+        </div>
+    </div>
+    
+    <p class="about-text">
+        Operating out of Kathmandu, Nepal, I specialize in bridging the gap between raw data and high-performance operational systems. My engineering focus ranges from architecting end-to-end e-commerce platforms to developing complex, cognitive memory pipelines and NLP microservices.
+    </p>
+    <p class="about-text">
+        Whether I am structuring massive datasets—like processing thousands of aviation codes into accessible APIs—or designing multi-level Data Flow Diagrams, my goal remains the same: building resilient, scalable, and intelligent back-end architectures.
+    </p>
+</div>
+
+            <!-- Right Column: Skills Terminal -->
+            <div class="dashboard-card about-skills">
+                <div class="dashboard-header">
+                    <span>System Capabilities</span>
+                    <span class="dashboard-status-live"><span class="pulse-dot"></span> Online</span>
+                </div>
+                
+                <div class="skills-container">
+                    <div class="skill-category">
+                        <span class="skill-category-label">Core Languages & Frameworks</span>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">FastAPI</span>
+                            <span class="skill-tag">JavaScript</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <span class="skill-category-label">AI & Data Processing</span>
+                        <div class="skill-tags">
+                            <span class="skill-tag">spaCy</span>
+                            <span class="skill-tag">Vector Embeddings</span>
+                            <span class="skill-tag">Playwright</span>
+                            <span class="skill-tag">Data Scraping</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <span class="skill-category-label">Architecture & Analytics</span>
+                        <div class="skill-tags">
+                            <span class="skill-tag">System Design (DFD)</span>
+                            <span class="skill-tag">API Development</span>
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">SQLite</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+<!--
+CONTACT & FOOTER SECTION
+-->
+    <section id="contact" class="dashboard-section" style="padding-bottom: 2rem;">
+        <div class="section-header">
+            <h2 class="section-title">Communication Protocols</h2>
+            <div class="section-line"></div>
+        </div>
+
+        <div class="contact-grid">
+            <div class="dashboard-card contact-card">
+                <div class="dashboard-header" style="justify-content: center; gap: 1.5rem;">
+                    <span>Terminal Status</span>
+                    <span class="dashboard-status-live"><span class="pulse-dot"></span> Awaiting Input</span>
+                </div>
+                
+                <h3 class="dashboard-title">Initiate Connection</h3>
+                <p class="about-text" style="max-width: 600px; margin: 1rem auto 0; text-align: center;">
+                    I am currently open to new development opportunities and architectural discussions. Whether you have a specific AI system in mind or want to talk about cognitive memory pipelines, my endpoints are open.
+                </p>
+
+                <div class="hero-actions contact-actions">
+                    <!-- Email Action -->
+                    <a href="mailto:pyakurelsakriya22@gmail.com" class="btn-primary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        Email Me
+                    </a>
+                    
+                    <!-- LinkedIn -->
+                    <a href="https://www.linkedin.com/in/sakriya-pyakurel-831551377/" class="btn-secondary" target="_blank" rel="noopener noreferrer">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        LinkedIn
+                    </a>
+
+                    <!-- GitHub -->
+                    <a href="https://github.com/SakriyaPyakurel" class="btn-secondary" target="_blank" rel="noopener noreferrer">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!-- 
+     WORK EXPERIENCE SECTION
+    -->
+<section id="experience" class="dashboard-section">
+    <h2 class="section-title" style="font-size: 2rem; margin-bottom: 2rem;">Engineering Experience</h2>
+
+    <div class="about-grid" style="gap: 2rem;">
+        <!-- Aura Himalaya Internship Experience -->
+        <div class="dashboard-card">
+            <div class="dashboard-header">
+                <span>Professional Experience</span>
+                <span style="font-family: var(--font-mono); color: var(--accent);">2025</span>
+            </div>
+            <h3 class="dashboard-title" style="margin: 1.5rem 0 0.5rem; font-size: 1.3rem;">Backend Developer Intern</h3>
+            <div style="font-family: var(--font-mono); color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem;">Aura Himalaya</div>
+            
+            <p class="about-text" style="font-size: 0.95rem; line-height: 1.6;">
+                Worked as a backend developer and core contributor to the backend infrastructure. Focused on developing and maintaining server-side logic, managing database queries, and ensuring API reliability.
+            </p>
+            <p class="about-text" style="font-size: 0.95rem; line-height: 1.6;">
+                Assisted in debugging system issues and optimizing database retrieval processes to improve request latency. Collaborated with the team to ensure smooth data flow between the server and the frontend interface.
+            </p>
+            
+            <div class="skill-tags" style="margin-top: 1.5rem;">
+                <span class="skill-tag">Backend Development</span>
+                <span class="skill-tag">API Integration</span>
+                <span class="skill-tag">Database Management</span>
+                <span class="skill-tag">Debugging</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--
+     RESEARCH & LAB LOGS SECTION
+-->
+<section id="research" class="dashboard-section" style="padding-bottom: 2rem;">
+    <h2 class="section-title" style="font-size: 2rem; margin-top: 3rem; margin-bottom: 2rem;">Research & Optimization Logs</h2>
+
+    <div class="about-grid" style="gap: 2rem;">
+        
+        <!-- Research Block 1: Mini-Sentiment Analyser -->
+        <div class="dashboard-card">
+            <div class="dashboard-header">
+                <span>NLP Research</span>
+                <span style="font-family: var(--font-mono); color: var(--accent);">2026</span>
+            </div>
+            
+            <h3 class="dashboard-title" style="margin: 1.5rem 0 0.5rem; font-size: 1.25rem;">
+                Mini-Sentiment Analyser
+            </h3>
+            
+            <p class="about-text" style="font-size: 0.95rem; line-height: 1.6;">
+                Engineered a lightweight sentiment analysis engine designed to showcase the efficiency of sentence embeddings. The research focused on proving a counter-intuitive principle: that leveraging dense semantic vectors allows for highly accurate predictive modeling even with strictly minimal training data.
+            </p>
+            <p class="about-text" style="font-size: 0.95rem; line-height: 1.6;">
+                By optimizing the embedding pipeline, the model achieves robust accuracy while significantly reducing computational overhead and the need for massive datasets.
+            </p>
+            
+            <div class="skill-tags" style="margin-top: 1.5rem;">
+                <span class="skill-tag">Sentence Embeddings</span>
+                <span class="skill-tag">Predictive Modeling</span>
+                <span class="skill-tag">NLP</span>
+                <span class="skill-tag">Data Optimization</span>
+            </div>
+        </div>
+
+        <!-- Research Block 2: Neural Divergent -->
+        <div class="dashboard-card">
+            <div class="dashboard-header">
+                <span>AI Architecture</span>
+                <span style="font-family: var(--font-mono); color: var(--accent);">2025 - 2026</span>
+            </div>
+            
+            <h3 class="dashboard-title" style="margin: 1.5rem 0 0.5rem; font-size: 1.25rem;">
+                Neural Divergent
+            </h3>
+            
+            <p class="about-text" style="font-size: 0.95rem; line-height: 1.6;">
+                Conceived and deployed a core subsystem to address context window decay in Large Language Models. Built a multi-tiered pipeline utilizing NLP entity extraction and semantic embedding matrices.
+            </p>
+            <p class="about-text" style="font-size: 0.95rem; line-height: 1.6;">
+                Designed custom Importance Estimators to dynamically throttle vector database bloat and manage runtime context injection, allowing for localized, long-term cognitive memory without degrading LLM response latency.
+            </p>
+            
+            <div class="skill-tags" style="margin-top: 1.5rem;">
+                <span class="skill-tag">LLM Context</span>
+                <span class="skill-tag">Vector Databases</span>
+                <span class="skill-tag">FastAPI</span>
+                <span class="skill-tag">Semantic Matrices</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+        <footer class="terminal-footer">
+            <div class="footer-content">
+                <div class="footer-logo">SP<span>.</span></div>
+                <div class="footer-text">
+                    &copy; 2026 Sakriya Pyakurel. Built entirely with raw HTML/CSS/JS.<br>
+                    <span style="color: var(--text-dark); font-size: 0.75rem;">System architecture log initialized.</span>
+                </div>
+            </div>
+        </footer>
+    </section>
+</div>
+
+
+    <!-- JavaScript Modules -->
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/navigation.js"></script>
+</body>
+</html>

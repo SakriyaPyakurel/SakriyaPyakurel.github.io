@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Architecture: Neural Divergent | Sakriya Pyakurel</title>
+    
+    <!-- Link to your existing CSS files -->
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    
+    <style>
+        /* Page-specific Architecture Flow */
+        .architecture-flow {
+            font-family: var(--font-mono);
+            color: var(--accent);
+            text-align: center;
+            font-size: 1rem;
+            line-height: 2;
+            padding: 2rem 1rem;
+            background-color: rgba(0, 0, 0, 0.2);
+            border-radius: 8px;
+        }
+
+        .flow-step {
+            display: inline-block;
+            background: rgba(0, 240, 255, 0.05);
+            border: 1px solid rgba(0, 240, 255, 0.2);
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            margin: 0.5rem;
+        }
+
+        /* Terminal Window Component */
+        .terminal-window {
+            background-color: #0b0f19;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+            margin-top: 1.5rem;
+        }
+        
+        .terminal-header {
+            background-color: rgba(255, 255, 255, 0.05);
+            padding: 0.5rem 1rem;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .terminal-dot {
+            width: 12px; height: 12px; border-radius: 50%;
+        }
+
+        .terminal-body {
+            padding: 1.5rem;
+            font-family: var(--font-mono);
+            font-size: 0.9rem;
+            color: #a0aec0;
+            line-height: 1.6;
+            overflow-x: auto;
+        }
+
+        /* Timeline Component */
+        .system-timeline {
+            border-left: 2px solid var(--border-color);
+            padding-left: 2rem;
+            margin-top: 2rem;
+            margin-left: 1rem;
+        }
+
+        .timeline-event {
+            position: relative;
+            margin-bottom: 3rem;
+        }
+
+        .timeline-event::before {
+            content: '';
+            position: absolute;
+            left: -2.45rem;
+            top: 0;
+            width: 16px;
+            height: 16px;
+            background-color: var(--bg-card);
+            border: 2px solid var(--accent);
+            border-radius: 50%;
+        }
+
+        .timeline-date {
+            font-family: var(--font-mono);
+            color: var(--accent);
+            font-size: 0.85rem;
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ==========================================
+         NAVIGATION
+         ========================================== -->
+    <nav class="glass-nav">
+        <div class="nav-content">
+            <a href="index.html" class="logo">SP<span>.</span></a>
+            <a href="index.html" class="btn-secondary" style="padding: 0.4rem 1rem; font-size: 0.85rem;">
+                &larr; Return to Dashboard
+            </a>
+        </div>
+    </nav>
+
+    <div class="container" style="padding-top: 140px; padding-bottom: 4rem;">
+        
+        <!-- 
+             CASE STUDY HEADER
+        -->
+        <div class="dashboard-header" style="margin-bottom: 1rem;">
+            <span>Flagship AI System</span>
+            <span class="dashboard-status-live"><span class="pulse-dot"></span> Active Core</span>
+        </div>
+        
+        <h1 class="section-title" style="font-size: 3rem; margin-bottom: 1rem;">Neural Divergent</h1>
+        <div class="dashboard-version" style="margin-bottom: 2rem; font-size: 1.2rem;">v0.4.0 &mdash; Cognitive Memory Engine</div>
+        
+        <p class="about-text" style="max-width: 800px; font-size: 1.1rem;">
+            A locally-managed cognitive pipeline designed to bridge the gap between static LLM context windows and persistent, human-like memory. 
+            Unlike standard RAG architectures that simply dump vector search results into a prompt, this engine utilizes an <strong>Importance Estimator</strong> and a <strong>Decision Engine</strong> to evaluate semantic weight before committing data to memory or retrieving it.
+        </p>
+
+        <div class="hero-actions" style="margin-top: 2rem;">
+            <a href="https://github.com/SakriyaPyakurel/Neural-Divergent" class="btn-secondary">View GitHub Repository</a>
+        </div>
+
+        <!-- 
+             COGNITIVE PIPELINE
+         -->
+        <h2 class="section-title" style="font-size: 2rem; margin-top: 4rem; margin-bottom: 2rem;">The Memory Pipeline</h2>
+        
+        <div class="dashboard-card">
+            <div class="dashboard-header"><span>Data Flow & Routing</span></div>
+            <div class="architecture-flow">
+                <div class="flow-step">1. User Input Text</div> &rarr; 
+                <div class="flow-step">2. spaCy Extractor (NER/Syntax)</div> &rarr; 
+                <div class="flow-step">3. Vector Embedding</div> <br> &darr; <br>
+                <div class="flow-step">4. Importance Estimator (Scoring)</div> &rarr; 
+                <div class="flow-step">5. Decision Engine (Store/Discard)</div> &rarr; 
+                <div class="flow-step">6. LLM Context Injection</div>
+            </div>
+        </div>
+
+        <div class="about-grid" style="margin-top: 2rem;">
+            <!-- Tech Specs -->
+            <div class="dashboard-card">
+                <div class="dashboard-header"><span>Core Technologies</span></div>
+                <div class="skills-container" style="margin-top: 1.5rem;">
+                    <div class="skill-category">
+                        <span class="skill-category-label">Processing & Inference</span>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">spaCy</span>
+                            <span class="skill-tag">Large Language Models</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <span class="skill-category-label">Storage & Routing</span>
+                        <div class="skill-tags">
+                            <span class="skill-tag">FastAPI</span>
+                            <span class="skill-tag">SQLite</span>
+                            <span class="skill-tag">Vector Embeddings</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- API Terminal -->
+            <div class="dashboard-card">
+                <div class="dashboard-header"><span>Endpoint Interaction (Mock)</span></div>
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <div class="terminal-dot" style="background: #ff5f56;"></div>
+                        <div class="terminal-dot" style="background: #ffbd2e;"></div>
+                        <div class="terminal-dot" style="background: #27c93f;"></div>
+                    </div>
+                    <div class="terminal-body">
+<span style="color: #27c93f;">POST</span> /api/v1/memory/evaluate
+<br><br>
+<span style="color: #c678dd;">Payload:</span> {
+  "text": "The server migration is scheduled for Friday at 2AM.",
+  "user_id": "sys_admin_01"
+}
+<br><br>
+<span style="color: #61afef;">Response (200 OK):</span> {
+  "semantic_score": 0.89,
+  "entities_extracted": ["server migration", "Friday", "2AM"],
+  "decision": "STORED",
+  "vector_id": "vec_88392a"
+}
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 
+             ARCHITECTURE EVOLUTION
+        -->
+        <h2 class="section-title" style="font-size: 2rem; margin-top: 4rem; margin-bottom: 2rem;">System Evolution</h2>
+        
+        <div class="dashboard-card">
+            <div class="system-timeline">
+                
+                <div class="timeline-event">
+                    <div class="timeline-date">v0.1.0 &mdash; Genesis</div>
+                    <h3 class="dashboard-title" style="font-size: 1.2rem; margin-bottom: 0.5rem;">Basic RAG Implementation</h3>
+                    <p class="about-text">
+                        Initial build using standard vector similarity search. System lacked the ability to differentiate between trivial conversational filler and important operational data. Context windows bloated quickly.
+                    </p>
+                </div>
+
+                <div class="timeline-event">
+                    <div class="timeline-date">v0.2.5 &mdash; Extraction Layer</div>
+                    <h3 class="dashboard-title" style="font-size: 1.2rem; margin-bottom: 0.5rem;">Integrating spaCy NLP</h3>
+                    <p class="about-text">
+                        Introduced an intermediate extraction layer. Before hitting the vector database, spaCy parses the input for Named Entities (NER) and syntactic structures, allowing the system to index concepts rather than just raw string embeddings.
+                    </p>
+                </div>
+
+                <div class="timeline-event">
+                    <div class="timeline-date">v0.4.0 &mdash; Current</div>
+                    <h3 class="dashboard-title" style="font-size: 1.2rem; margin-bottom: 0.5rem;">The Decision Engine</h3>
+                    <p class="about-text">
+                        Implemented the Importance Estimator. The system now scores incoming text on a semantic weight scale. Data below the threshold is processed for immediate LLM response but discarded from long-term memory, mimicking human cognitive filtering.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="terminal-footer">
+            <div class="footer-content">
+                <div class="footer-logo">SP<span>.</span></div>
+                <div class="footer-text">
+                    &copy; 2026 Sakriya Pyakurel. <br>
+                    <span style="color: var(--text-dark); font-size: 0.75rem;">Neural Divergent subsystem log closed.</span>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+</html>

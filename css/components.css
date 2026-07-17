@@ -1,0 +1,342 @@
+/* =========================================
+   COMPONENTS: Buttons & Links
+   ========================================= */
+
+/* Shared Button Logic */
+.btn-primary, .btn-secondary, .btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.btn-primary svg, .btn-secondary svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* Primary Action (Resume) */
+.btn-primary {
+    background-color: var(--accent);
+    color: var(--text-main);
+    border: 1px solid var(--accent);
+    box-shadow: 0 0 0 rgba(59, 130, 246, 0);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px var(--accent-glow);
+}
+
+/* Secondary Actions (GitHub, LinkedIn) */
+.btn-secondary {
+    background-color: transparent;
+    color: var(--text-main);
+    border: 1px solid var(--border-hover);
+}
+
+.btn-secondary:hover {
+    border-color: var(--text-muted);
+    background-color: var(--surface-hover);
+    transform: translateY(-2px);
+}
+
+/* Outline Button (Nav Resume) */
+.btn-outline {
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    padding: 0.5rem 1.2rem;
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+
+.btn-outline:hover {
+    background-color: var(--accent);
+    color: var(--text-main);
+    box-shadow: 0 0 10px var(--accent-glow);
+}
+
+/* =========================================
+   COMPONENTS: Text & Tags
+   ========================================= */
+
+.role-tag {
+    font-family: var(--font-mono);
+    color: var(--accent);
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    display: inline-block;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* =========================================
+   COMPONENTS: Dashboard Cards
+   ========================================= */
+
+.dashboard-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    transition: transform var(--transition-smooth), border-color var(--transition-fast);
+}
+
+.dashboard-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--border-hover);
+}
+
+/* Header & Status */
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.dashboard-status-live {
+    color: var(--success);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 700;
+}
+
+.pulse-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--success);
+    border-radius: 50%;
+    /* Pulse animation will be attached in animations.css */
+    box-shadow: 0 0 8px var(--success); 
+}
+
+/* Title & Version */
+.dashboard-title {
+    font-size: 1.8rem;
+    margin-bottom: 0.2rem;
+    color: var(--text-main);
+}
+
+.dashboard-version {
+    color: var(--text-muted);
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+}
+
+/* System Stats Grid */
+.dashboard-stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    padding: 1rem;
+    background-color: rgba(0,0,0,0.2);
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-color);
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.stat-label {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+}
+
+.stat-value {
+    font-family: var(--font-mono);
+    font-size: 1.25rem;
+    color: var(--text-main);
+    font-weight: 700;
+}
+
+/* Progress Bar */
+.dashboard-progress-section {
+    margin-bottom: 2rem;
+}
+
+.dashboard-progress-label {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 0.75rem;
+}
+
+.progress-percentage {
+    color: var(--success);
+}
+
+.dashboard-progress-bg {
+    background-color: var(--border-color);
+    height: 6px;
+    border-radius: 3px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.dashboard-progress-fill {
+    background-color: var(--success);
+    height: 100%;
+    width: 0%; /* Starts at 0, JS or animations.css will fill it based on data-progress */
+    border-radius: 3px;
+    box-shadow: 0 0 10px var(--success-glow);
+}
+
+/* Sections (Commits & Phases) */
+.dashboard-commit-section, 
+.dashboard-phase-section {
+    margin-bottom: 1.5rem;
+}
+
+.dashboard-section-label {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.dashboard-commit-item {
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--text-main);
+}
+
+.commit-hash {
+    color: var(--accent);
+}
+
+.commit-date {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    margin-left: auto;
+}
+
+.dashboard-phase-text {
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    color: var(--success);
+}
+.stat-value {
+    font-family: var(--font-mono);
+    font-size: 1.25rem;
+    color: var(--text-main);
+    font-weight: 700;
+}
+
+/* Class for text-heavy metrics (Tech stacks, categories, etc.) */
+.stat-value-sub {
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    color: var(--text-main);
+    font-weight: 600;
+    line-height: 1.4;
+    margin-top: 0.25rem;
+}
+/* =========================================
+   COMPONENTS: Skill Tags
+   ========================================= */
+
+.skills-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.skill-category-label {
+    display: block;
+    color: var(--text-main);
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.75rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.5rem;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.skill-tag {
+    background-color: rgba(0, 240, 255, 0.05);
+    border: 1px solid rgba(0, 240, 255, 0.2);
+    color: var(--accent);
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+}
+
+.skill-tag:hover {
+    background-color: rgba(0, 240, 255, 0.15);
+    border-color: var(--accent);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 240, 255, 0.1);
+}
+/*
+   COMPONENTS: Profile Avatar
+*/
+
+.profile-header-block {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 1.5rem;
+}
+
+.operator-avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    object-fit: cover;
+    background-color: var(--bg-card);
+    
+    /* The filter desaturates the image slightly and bumps contrast 
+       to make it look like a seamless part of a dark-mode terminal */
+    filter: grayscale(20%) contrast(105%) brightness(95%);
+    transition: all 0.3s ease;
+}
+
+/* Subtle glowing accent effect on hover */
+.dashboard-card:hover .operator-avatar {
+    border-color: var(--accent);
+    box-shadow: 0 0 15px rgba(0, 240, 255, 0.15);
+}

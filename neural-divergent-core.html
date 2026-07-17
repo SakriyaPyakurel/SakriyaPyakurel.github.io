@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Core Architecture: Neural Divergent | Sakriya Pyakurel</title>
+    
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    
+    <style>
+        /* Specific tweaks for the AI pipeline visualization */
+        .ai-pipeline {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .pipeline-node {
+            background-color: rgba(0, 240, 255, 0.05);
+            border: 1px solid rgba(0, 240, 255, 0.2);
+            padding: 1.5rem;
+            border-radius: 8px;
+            font-family: var(--font-mono);
+            color: var(--accent);
+            text-align: center;
+            font-size: 1.1rem;
+            position: relative;
+        }
+
+        .pipeline-arrow {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 1.5rem;
+        }
+
+        /* Timeline specific CSS */
+        .timeline-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .timeline-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!--
+         NAVIGATION
+     -->
+    <nav class="glass-nav">
+        <div class="nav-content">
+            <a href="index.html" class="logo">SP<span>.</span></a>
+            <a href="index.html" class="btn-secondary" style="padding: 0.4rem 1rem; font-size: 0.85rem;">
+                &larr; Return to Dashboard
+            </a>
+        </div>
+    </nav>
+
+    <div class="container" style="padding-top: 140px; padding-bottom: 4rem;">
+        
+        <!-- 
+             CASE STUDY HEADER
+             -->
+        <div class="dashboard-header" style="margin-bottom: 1rem;">
+            <span>Flagship AI System</span>
+            <span class="dashboard-status-live"><span class="pulse-dot"></span> Operational</span>
+        </div>
+        
+        <h1 class="section-title" style="font-size: 3rem; margin-bottom: 1rem;">Neural Divergent</h1>
+        <div class="dashboard-version" style="font-size: 1.2rem; margin-bottom: 2rem;">v0.4.0 &mdash; Cognitive Memory Engine</div>
+        
+        <p class="about-text" style="max-width: 800px; font-size: 1.1rem;">
+            Standard Large Language Models suffer from static context windows and transient memory. 
+            <strong>Neural Divergent</strong> is an external cognitive architecture that acts as a long-term memory engine. 
+            By utilizing semantic representation and dynamic importance estimation, the system actively decides what information 
+            needs to be retained, vectorized, and injected into the LLM's context at runtime.
+        </p>
+
+        <div class="hero-actions" style="margin-top: 2rem;">
+            <a href="https://github.com/SakriyaPyakurel/Neural-Divergent" class="btn-secondary">View GitHub Repository</a>
+        </div>
+
+        <!-- 
+             TECHNICAL CAPABILITIES
+            -->
+        <div class="dashboard-card" style="margin-top: 3rem;">
+            <div class="dashboard-header">
+                <span>Core Technology Stack</span>
+            </div>
+            <div class="skills-container" style="margin-top: 1.5rem;">
+                <div class="skill-category">
+                    <span class="skill-category-label">Processing & NLP</span>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python Core</span>
+                        <span class="skill-tag">spaCy</span>
+                        <span class="skill-tag">Semantic Extraction</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <span class="skill-category-label">Memory & Architecture</span>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Vector Embeddings</span>
+                        <span class="skill-tag">SQLite</span>
+                        <span class="skill-tag">Importance Estimators</span>
+                        <span class="skill-tag">FastAPI REST</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 
+             THE COGNITIVE PIPELINE
+             -->
+        <h2 class="section-title" style="font-size: 2rem; margin-top: 4rem; margin-bottom: 2rem;">Execution Pipeline</h2>
+        
+        <div class="about-grid">
+            <!-- Left: Pipeline Description -->
+            <div class="dashboard-card">
+                <div class="dashboard-header"><span>System Mechanics</span></div>
+                <h3 class="dashboard-title" style="margin: 1.5rem 0 1rem; font-size: 1.25rem;">How It Thinks</h3>
+                <p class="about-text">
+                    When data enters the system, it is not merely stored. It is passed through a natural language extractor (spaCy) to identify core entities and intents.
+                </p>
+                <p class="about-text">
+                    The <strong>Semantic Representation</strong> layer converts this text into mathematical vectors, which are then graded by the <strong>Importance Estimator</strong>. Only highly relevant cognitive nodes are permitted into long-term storage, preventing database bloat and maintaining highly contextual LLM retrieval.
+                </p>
+            </div>
+
+            <!-- Right: Interactive / Visual Flow -->
+            <div class="dashboard-card">
+                <div class="dashboard-header"><span>Pipeline Flow</span></div>
+                <div class="ai-pipeline">
+                    <div class="pipeline-node" style="color: var(--text-main); border-color: var(--border-color);">1. Raw User Input</div>
+                    <div class="pipeline-arrow">&darr;</div>
+                    <div class="pipeline-node">2. NLP Extractor (spaCy)</div>
+                    <div class="pipeline-arrow">&darr;</div>
+                    <div class="pipeline-node">3. Semantic Vectorization</div>
+                    <div class="pipeline-arrow">&darr;</div>
+                    <div class="pipeline-node" style="border-color: #ff0055; box-shadow: 0 0 15px rgba(255,0,85,0.1); color: #ff0055;">4. Importance Estimator & Decision Engine</div>
+                    <div class="pipeline-arrow">&darr;</div>
+                    <div class="pipeline-node">5. SQLite / Vector DB Storage & LLM Injection</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 
+             ARCHITECTURE EVOLUTION (TIMELINE)
+       -->
+        <h2 class="section-title" style="font-size: 2rem; margin-top: 4rem; margin-bottom: 2rem;">Architecture Evolution</h2>
+        
+        <div class="timeline-grid">
+            
+            <div class="dashboard-card">
+                <div class="dashboard-header"><span>Phase 1</span></div>
+                <h3 class="dashboard-title" style="margin: 0.5rem 0; font-size: 1.1rem;">v0.1.0: Prompt Chaining</h3>
+                <p class="about-text" style="font-size: 0.95rem;">
+                    Initial prototype. Relied entirely on massive prompt chains and localized text files. Hit maximum context window limitations rapidly, causing memory hallucinations.
+                </p>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="dashboard-header"><span>Phase 2</span></div>
+                <h3 class="dashboard-title" style="margin: 0.5rem 0; font-size: 1.1rem;">v0.2.0: Entity Extraction</h3>
+                <p class="about-text" style="font-size: 0.95rem;">
+                    Introduced spaCy. The system learned to strip "stop words" and isolate only critical nouns and verbs, storing them in an early SQLite relational setup.
+                </p>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="dashboard-header"><span>Phase 3</span></div>
+                <h3 class="dashboard-title" style="margin: 0.5rem 0; font-size: 1.1rem;">v0.3.0: Semantic Vectorization</h3>
+                <p class="about-text" style="font-size: 0.95rem;">

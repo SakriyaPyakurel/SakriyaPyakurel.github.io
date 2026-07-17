@@ -1,0 +1,145 @@
+/*
+   RESPONSIVE LAYOUT & SCALING
+*/
+
+/* 
+  1400px is var(--max-width) from variables.css, 
+*/
+
+/* --- Laptops & Small Desktops (< 1200px) --- */
+@media (max-width: 1200px) {
+    .hero {
+        gap: 2rem;
+    }
+    
+    .hero h1 {
+        font-size: 4rem;
+    }
+
+    .hero .dashboard-card {
+        flex: 0 0 400px;
+        width: 400px;
+    }
+}
+
+/* --- Tablets & Large iPads (< 992px) --- */
+@media (max-width: 992px) {
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+        padding-top: 140px; /* Give more breathing room below nav */
+        min-height: auto;
+    }
+
+    .hero-content {
+        max-width: 100%;
+        margin-bottom: 2rem;
+    }
+
+    /* Expand the card to look like a full-width dashboard widget */
+    .hero .dashboard-card {
+        flex: none;
+        width: 100%;
+        max-width: 600px; /* Keeps it from stretching too far out of proportion */
+    }
+}
+
+/* --- Mobile Landscape & Small Tablets (< 768px) --- */
+@media (max-width: 768px) {
+    .container {
+        padding-inline: 1.5rem;
+    }
+
+    .glass-nav {
+        padding: 1rem 1.5rem;
+    }
+
+    /* Hiding standard nav links on mobile to make room for the logo and Resume button */
+    .nav-links {
+        display: none; 
+    }
+
+    .hero h1 {
+        font-size: 3.2rem;
+        letter-spacing: -1px;
+    }
+
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+
+    /* Allowing buttons to wrap naturally on tight screens */
+    .hero-actions {
+        flex-wrap: wrap;
+    }
+    
+    .btn-primary, .btn-secondary {
+        width: 100%; /* Full width buttons for easy tapping */
+    }
+    .projects-grid {
+        grid-template-columns: 1fr; 
+    }
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* --- Mobile Portrait (< 576px) --- */
+@media (max-width: 576px) {
+    .hero {
+        padding-top: 120px;
+    }
+
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+
+    .dashboard-card {
+        padding: 1.5rem;
+    }
+
+    .dashboard-title {
+        font-size: 1.5rem;
+    }
+
+    /* Stack the system stats vertically to save horizontal space */
+    .dashboard-stats-grid {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+
+    .dashboard-progress-label {
+        flex-direction: column;
+        gap: 0.25rem;
+    }
+    
+    .dashboard-commit-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.25rem;
+    }
+    
+    .commit-date {
+        margin-left: 0;
+        color: var(--text-dark);
+    }
+    .footer-content {
+        flex-direction: column;
+        gap: 1.5rem;
+        text-align: center;
+    }
+
+    .footer-text {
+        text-align: center;
+    }
+    .profile-header-block {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+    
+    .operator-avatar {
+        width: 80px;
+        height: 80px;
+    }
+}

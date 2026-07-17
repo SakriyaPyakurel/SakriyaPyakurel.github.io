@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Architecture: All In One Store | Sakriya Pyakurel</title>
+    
+    <!-- Link to your existing CSS files -->
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    
+    <style>
+        /* A few page-specific tweaks to handle the architecture flow diagram */
+        .architecture-flow {
+            font-family: var(--font-mono);
+            color: var(--accent);
+            text-align: center;
+            font-size: 1.1rem;
+            line-height: 2.5;
+            padding: 2rem 0;
+            background-color: rgba(0, 0, 0, 0.2);
+            border-radius: 8px;
+        }
+        
+        .image-placeholder {
+            width: 100%;
+            height: 300px;
+            border: 1px dashed var(--border-color);
+            background-color: rgba(11, 15, 25, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-muted);
+            font-family: var(--font-mono);
+            border-radius: 4px;
+            margin-top: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ==========================================
+         NAVIGATION (Simplified for Case Study)
+         ========================================== -->
+    <nav class="glass-nav">
+        <div class="nav-content">
+            <a href="index.html" class="logo">SP<span>.</span></a>
+            <a href="index.html" class="btn-secondary" style="padding: 0.4rem 1rem; font-size: 0.85rem;">
+                &larr; Return to Dashboard
+            </a>
+        </div>
+    </nav>
+
+    <div class="container" style="padding-top: 140px; padding-bottom: 4rem;">
+        
+        <!-- ==========================================
+             CASE STUDY HEADER
+             ========================================== -->
+        <div class="dashboard-header" style="margin-bottom: 1rem;">
+            <span>E-Commerce Case Study</span>
+            <span style="color: var(--text-muted); font-family: var(--font-mono); font-size: 0.8rem;">Status: Functional</span>
+        </div>
+        
+        <h1 class="section-title" style="font-size: 3rem; margin-bottom: 1rem;">All In One Store</h1>
+        
+        <p class="about-text" style="max-width: 800px; font-size: 1.1rem;">
+            A scalable, single-owner e-commerce platform built to handle the entire lifecycle of online retail. 
+            Designed with a decoupled architecture utilizing FastAPI for the backend REST API, SQLAlchemy ORM for robust data management, and secure JWT authentication.
+        </p>
+
+        <div class="hero-actions" style="margin-top: 2rem;">
+            <a href="#" class="btn-secondary" target="_blank">View GitHub Repository</a>
+        </div>
+
+        <!-- ==========================================
+             TECHNICAL HIGHLIGHTS
+             ========================================== -->
+        <div class="dashboard-card" style="margin-top: 3rem;">
+            <div class="dashboard-header">
+                <span>Technical Specifications</span>
+            </div>
+            <div class="skills-container" style="margin-top: 1.5rem;">
+                <div class="skill-category">
+                    <span class="skill-category-label">Backend Architecture</span>
+                    <div class="skill-tags">
+                        <span class="skill-tag">FastAPI</span>
+                        <span class="skill-tag">RESTful API Design</span>
+                        <span class="skill-tag">Repository Pattern</span>
+                        <span class="skill-tag">JWT Authentication</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <span class="skill-category-label">Data & Logic</span>
+                    <div class="skill-tags">
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">SQLAlchemy ORM</span>
+                        <span class="skill-tag">Shopping Cart Logic</span>
+                        <span class="skill-tag">Session Management</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--
+             ARCHITECTURE DIAGRAMS
+        -->
+        <h2 class="section-title" style="font-size: 2rem; margin-top: 4rem; margin-bottom: 2rem;">System Design</h2>
+        
+        <div class="about-grid">
+            <!-- Left: Flowchart -->
+            <div class="dashboard-card">
+                <div class="dashboard-header"><span>Request Flow</span></div>
+                <div class="architecture-flow" style="margin-top: 1rem;">
+                    [ Client Interface ]<br>
+                    &darr;<br>
+                    [ FastAPI REST API ]<br>
+                    &darr;<br>
+                    [ Business Logic ]<br>
+                    &darr;<br>
+                    [ SQLAlchemy ORM ]<br>
+                    &darr;<br>
+                    [ MySQL Database ]
+                </div>
+            </div>
+
+            <!-- Right: Class Diagram Placeholder -->
+            <div class="dashboard-card">
+                <div class="dashboard-header"><span>Database Architecture</span></div>
+                <img src="assets/images/ecommerce_class_diagram.png" alt="Class Diagram" style="width: 100%; border-radius: 4px; margin-top: 1rem;">
+            </div>
+        </div>
+
+        <!--
+             INTERFACE GALLERY
+        -->
+        <h2 class="section-title" style="font-size: 2rem; margin-top: 4rem; margin-bottom: 2rem;">Interface Renders</h2>
+        
+        <div class="projects-grid">
+            <!-- Gallery Item 1 -->
+            <div class="dashboard-card">
+                <div class="dashboard-header"><span>Route: / & /products</span></div>
+                <div class="dashboard-version">Storefront Homepage</div>
+                <img src="assets/images/ecommerce_landing.png" alt="Home page" style="width: 100%; border-radius: 4px; margin-top: 1rem;">
+            </div>
+
+            <!-- Gallery Item 2 -->
+            <div class="dashboard-card">
+                <div class="dashboard-header"><span>Route: /login</span></div>
+                <div class="dashboard-version">Authentication (JWT)</div>
+                <img src="assets/images/ecommerce_login.png" alt="Login page" style="width: 100%; border-radius: 4px; margin-top: 1rem;">
+            </div>
+
+            <!-- Gallery Item 3 -->
+            <div class="dashboard-card">
+                <div class="dashboard-header"><span>Route: /products</span></div>
+                <div class="dashboard-version">Product Catalog</div>
+                <img src="assets/images/ecommerce_products.png" alt="Product catalog page" style="width: 100%; border-radius: 4px; margin-top: 1rem;">
+            </div>
+
+            <!-- Gallery Item 4 -->
+            <div class="dashboard-card">
+                <div class="dashboard-header"><span>Route: /cart & /checkout</span></div>
+                <div class="dashboard-version">Order Processing</div>
+                 <img src="assets/images/ecommerce_checkout.png" alt="Checkout page" style="width: 100%; border-radius: 4px; margin-top: 1rem;">
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="terminal-footer">
+            <div class="footer-content">
+                <div class="footer-logo">SP<span>.</span></div>
+                <div class="footer-text">
+                    &copy; 2026 Sakriya Pyakurel. <br>
+                    <span style="color: var(--text-dark); font-size: 0.75rem;">E-Commerce subsystem log closed.</span>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+</html>
